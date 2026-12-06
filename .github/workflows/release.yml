@@ -100,7 +100,7 @@ jobs:
           security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
           echo "signing identities:"
           security find-identity -p codesigning "$KC"
-          security find-identity -v -p codesigning "$KC" | grep -q "Apple Development: hello@hertly.com"
+          security find-identity -v -p codesigning "$KC" | grep -q "Apple Development: EDILSON NUNEZ"
       - name: Tools
         run: |
           brew install --quiet xcodegen > /dev/null
