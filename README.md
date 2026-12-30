@@ -215,7 +215,9 @@ Yes, one at a time. A Mac connecting by itself never kicks out the one already s
 <summary><b>Will my Mac sleep while a tablet is connected?</b></summary>
 
 Not while it's showing a picture. Turn on **Keep awake** in **Settings › General** to keep it
-reachable for remote desktop too.
+reachable for remote desktop too, with its display on. On a MacBook, **Never sleep, even with the lid
+closed** also covers a closed lid on battery; turn it off before uninstalling the app, because it's a
+setting of the Mac itself.
 </details>
 
 <details>
