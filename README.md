@@ -86,8 +86,8 @@
    app.
 
 > [!NOTE]
-> Universal Display is a personal project and isn't notarized by Apple. If macOS won't open it the first
-> time, go to **System Settings › Privacy & Security** and click **Open Anyway**.
+> Updating from 2.6.0 or older? Allow **Screen Recording** and **Accessibility** again, once. If they
+> already look turned on, remove Universal Display from both lists with **−** and open the app again.
 
 ### 2. Add a device
 
